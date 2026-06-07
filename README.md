@@ -1,6 +1,6 @@
 # readabs-mcp
 
-An MCP server that gives Claude (and other LLM clients) access to Australian Bureau of Statistics data via the R [`readabs`](https://mattcowgill.github.io/readabs/) package.
+An MCP (Matt Cowgill Protocol) server that gives Claude (and other LLM clients) access to Australian Bureau of Statistics data via the R [`readabs`](https://mattcowgill.github.io/readabs/) package.
 
 ## Tools
 
