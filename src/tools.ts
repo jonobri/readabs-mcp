@@ -86,7 +86,7 @@ export function registerAbsTools(server: McpServer): void {
     "Query the ABS.Stat SDMX API. Use abs_list_api_dataflows to find available dataflow IDs and abs_get_api_datastructure to understand the filterable dimensions. Returns tidy data with one column per dimension plus obs_value.",
     {
       id: z.string().describe("Dataflow ID (e.g. 'CPI', 'LF', 'ERP_PROJ')"),
-      datakey: z.record(z.string()).optional().describe(
+      datakey: z.record(z.string(), z.string()).optional().describe(
         "Filter dimensions server-side, e.g. {\"MEASURE\": \"1\", \"REGION\": \"1GSYD\"}. Keys and values from abs_get_api_datastructure."
       ),
       start_period: z.string().optional().describe(
